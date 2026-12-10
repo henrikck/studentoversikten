@@ -2,9 +2,9 @@
 
 A student portal for events and part-time jobs. Students find and sign up for company events and browse job listings. Companies publish their own events and listings and manage who attends. Admins get an overview of users, events and listings.
 
-**Django REST Framework** backend, **React 19 + Vite** frontend, role-based access for students, companies and admins, plus dark mode and multiple languages.
+Django REST Framework backend, React 19 + Vite frontend, role-based access for students, companies and admins, plus dark mode and multiple languages.
 
-> Group project in **TDT4140 Software Engineering** at NTNU, spring 2026, built in Scrum sprints with a team of five.
+> Group project in TDT4140 Software Engineering at NTNU, spring 2026, built in Scrum sprints with a team of five.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-5.2-092E20?logo=django&logoColor=white)
@@ -25,22 +25,22 @@ A student portal for events and part-time jobs. Students find and sign up for co
 
 ## Features
 
-**For students**
+### Students
 - Browse events with search, category filter (social, career, workshop, sport, academic, party) and sorting
 - Sign up for events with live capacity and a list of who's attending
 - Browse job listings (full-time, part-time, internship, summer jobs) filtered by city
 - Explore partner companies and their events and listings
 - Profile page with your role and how many strikes you have
 
-**For companies**
+### Companies
 - Create and edit their own events and job listings, with image upload
 - See everyone registered for their events
-- Give **strikes** (0–3) to participants who don't show up
+- Give strikes (0–3) to participants who don't show up
 
-**For admins**
+### Admins
 - Overview of all users, events and listings, and the strikes each user has received
 
-**Everywhere**
+### All users
 - Light and dark theme
 - Norwegian and Portuguese UI with `react-i18next`, switchable at runtime
 - Seed command that fills the database with realistic test data
@@ -75,7 +75,7 @@ flowchart LR
 
 Requires Python 3.10+ and Node.js 18+.
 
-**Backend** (http://127.0.0.1:8000)
+Backend, on http://127.0.0.1:8000:
 
 ```bash
 cd app/backend
@@ -87,7 +87,7 @@ python manage.py seed_db        # companies, events, listings and test users
 python manage.py runserver
 ```
 
-**Frontend** (http://localhost:5173)
+Frontend, on http://localhost:5173:
 
 ```bash
 cd app/frontend
