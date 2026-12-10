@@ -3,7 +3,6 @@ import { MemoryRouter } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import { vi, describe, test, expect, beforeEach } from "vitest";
 
-import { MemoryRouter } from "react-router-dom";
 
 // Parts of the tests were generated with Google Gemini by Henrik C Kran
 

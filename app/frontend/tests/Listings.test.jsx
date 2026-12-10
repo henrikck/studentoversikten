@@ -4,7 +4,6 @@ import { vi, describe, test, expect, beforeEach } from "vitest";
 import { Listings } from "../src/pages/Listings";
 import { fetchAds } from "../src/services/api";
 
-import { vi, describe, test, expect, beforeEach } from 'vitest';
 
 // Parts of the tests were generated with Google Gemini by Henrik C Kran
 

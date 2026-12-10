@@ -71,7 +71,7 @@ describe("Navbar Component", () => {
         expect(adminLink).toHaveAttribute("href", "/administration");
     });
 
-    test("viser django-admin-knappen med riktig lenke for admin", () => {
+    test("viser administrator-knappen med riktig lenke for admin", () => {
         vi.mocked(useAuth).mockReturnValue({ user: { role: "admin" } });
 
         render(
@@ -80,10 +80,9 @@ describe("Navbar Component", () => {
             </MemoryRouter>
         );
 
-        const adminBtn = screen.getByRole("button", { name: /^Admin$/i });
-        const adminLink = adminBtn.closest("a");
+        const adminLink = screen.getByRole("button", { name: /administrator arbeid/i });
 
-        expect(adminLink).toHaveAttribute("href", "http://127.0.0.1:8000/admin/");
+        expect(adminLink).toHaveAttribute("href", "/admin-work");
         expect(screen.queryByRole("button", { name: /Administrasjon/i })).not.toBeInTheDocument();
     });
 }); 

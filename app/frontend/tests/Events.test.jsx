@@ -4,8 +4,6 @@ import { vi, describe, test, expect, beforeEach } from "vitest";
 import { Events } from "../src/pages/Events";
 import { fetchEvents } from "../src/services/api";
 
-import { vi, describe, test, expect, beforeEach } from 'vitest';
-import { MemoryRouter } from "react-router-dom";
 
 // Parts of the tests were generated with Google Gemini by Henrik C Kran
 
